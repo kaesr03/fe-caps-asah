@@ -199,7 +199,7 @@ const Dashboard = () => {
             value={data.value}
             icon={data.title === 'Total Aset' ? BarChart3 : data.title === 'Normal' ? CheckCircle : data.title === 'Warning' ? AlertCircle : AlertTriangle}
             color={data.title === 'Total Aset' ? 'bg-blue-500' : data.title === 'Normal' ? 'bg-green-500' : data.title === 'Warning' ? 'bg-yellow-500' : 'bg-red-500'}
-            percentage={data.rate.toFixed(2)}
+            percentage={data.rate == null ? "-" : data.rate.toFixed(2)}
           />
         ))}
       </div>
